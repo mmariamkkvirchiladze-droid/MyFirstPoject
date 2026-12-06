@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>ჩემი პირველი საიტი | 10X</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+       <img src="images.png" alt="10X კოლეჯის ლოგო">
+    </header>
+
+    <section id="welcome">
+    <h1>გამარჯობა!</h1>
+
+    <p>მე ვიწყებ პროგრამირების სწავლას 10X-ში.</p>
+
+    <button id="startButton">გავიცნოთ ერთმანეთი?</button>
+</section>
+<section id="nameForm" style="display: none;">
+    <h1>მე მარიამი ვარ. შენ რა გქვია?</h1>
+
+    <div class="name-input">
+        <input type="text" id="visitorName" placeholder="შეიყვანე შენი სახელი" maxlength="30">
+    </div>
+   <p id="errorMessage"></p>
+    <div class="send-button">
+        <button  id="sendButton">გაგზავნა</button>
+    </div>
+</section>
+<section id="finalScreen" style="display: none;">
+
+    <h1 id="greeting"></h1>
+
+    <button id="restartButton">საწყის გვერდზე დაბრუნება</button>
+
+</section>
+<script src="script.js"></script>
+</body>
+</html>
